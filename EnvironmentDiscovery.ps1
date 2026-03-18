@@ -4,6 +4,7 @@ param(
 #This tool will run Graph API queries against a tenant or specific subscriptions in a tenant and generate a formatted Excel Spreadsheet with the results in the current folder.
 #Copy this file to a local folder, say c:\code  You may need to run "set-ExecutionPolicy -scope CurrentUser -ExecutionPolicy Unrestricted"
 #usage: ./EnvironmentDiscovery.ps1 -Tenant "xxxxx-xxxxxx-xxxxxx" #Customer's tenant
+#v1
 
 if (-not $Tenant) {
   Write-Host "Tenant ID not provided. Using default or prompting..."
